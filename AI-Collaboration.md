@@ -79,9 +79,6 @@
 
 [Build with AI - Codex Pathway 수료증](https://oaiacademy.credential.net/4f9a2788-a271-4d18-aa24-e113ba09553d)
 
-[포트폴리오 교육 및 자료](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#resources)
-
-[기획과 구현 범위 교차 검토](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review) | [손님 배치와 주문 수락 범위 조정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)
 
 ---
 
