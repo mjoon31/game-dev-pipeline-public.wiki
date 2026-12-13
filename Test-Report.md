@@ -15,6 +15,8 @@
 
 ## 복사용 양식
 
+<div><br></div>
+
 ```markdown
 # 테스트 결과 보고서
 
@@ -45,6 +47,8 @@
 <p><br></p>
 
 ## 작성 예시
+
+<div><br></div>
 
 **2026년 12월 11일 Windows 씬 배치 시험**에서는 첫 실행에 프리팹 1개를 배치했고 재실행 시 추가는 0개였습니다. 씬을 다시 열어도 직접 조정한 위치와 참조가 유지됐습니다. 격자 등록 규칙 3개는 다른 시험에 기록합니다. [공용 도구의 씬 배치 검증](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools)
 

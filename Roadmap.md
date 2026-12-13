@@ -46,6 +46,8 @@
 
 ## 앞으로 검토할 기능
 
+<div><br></div>
+
 - **[캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)**에서는 승인 모델 하나와 공통 규칙을 기준으로 저폴리화, 팔레트, 재질, 아웃라인이 캐릭터의 개성에 미치는 영향을 살펴봅니다. 실제 모델 시험은 아직 진행하지 않았습니다.
 - **[외부 SDK 연동 도구 설계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/SDK-Integration)**에서는 클라우드 저장과 보상형 광고를 선택하고 설치 전 충돌을 확인하는 절차를 다룹니다. 구현과 기기 시험은 아직 진행하지 않았습니다.
 - **[Unity 클라이언트와 백엔드, DB 협업 설계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Client-Backend-DB)**에서는 체크포인트 저장 직후 연결이 끊기는 가상 사례를 통해 담당별 역할과 중복 지급 검수 절차를 설명합니다.
@@ -55,6 +57,8 @@
 <p><br></p>
 
 ## 팀 개발 검증 계획
+
+<div><br></div>
 
 같은 씬이나 프리팹을 동시에 수정할 때의 충돌 감지와 담당자 변경 후 문제 재현을 우선 검토합니다.<br>
 이후 버전 불일치에 따른 복구와 장기 작업 인계까지 검증할 계획입니다.

@@ -11,6 +11,8 @@
 
 ## 제작 흐름
 
+<div><br></div>
+
 ![게임 리뷰와 기획, Unity 제작 및 검증 과정을 연결한 전체 도식](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/01_Pipeline.png)
 
 - **[리뷰에서 첫 콘텐츠까지](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)** — 아이디어를 검증할 질문으로 바꾸고, 시제품에서 확인한 결과를 본 제작에 연결합니다.
@@ -48,6 +50,8 @@
 <p><br></p>
 
 ## 검증 기록과 확장 계획
+
+<div><br></div>
 
 - [환경별 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation) — Unity, Windows, Android에서 확인한 범위와 남은 항목
 - [향후 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) — 캐릭터 스타일, SDK 연동, 서버 협업과 팀 운영 설계

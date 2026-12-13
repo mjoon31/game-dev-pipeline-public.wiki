@@ -41,6 +41,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 
 ## 01 게임 제작 파이프라인
 
+<div><br></div>
+
 [프로젝트 개요](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#overview) | 운영 구조 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/01_Pipeline.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/01_Pipeline.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/01_Pipeline.mmd)
 
 ![게임 제작 파이프라인 — 리뷰에서 시작한 기획을 작품별 개발과 공용 도구에 연결합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/01_Pipeline.png)
@@ -59,6 +61,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 
 ## 02 리뷰에서 첫 콘텐츠까지
 
+<div><br></div>
+
 [제작 과정](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow) | 제작 절차 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.mmd)
 
 ![리뷰에서 첫 콘텐츠까지 — 한 판에서 확인할 질문을 정하고 플레이 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png)
@@ -74,6 +78,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 <a id="diagram-03"></a>
 
 ## 03 Codex 작업 요청과 검수
+
+<div><br></div>
 
 [담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | 햄포차 사례 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/03_Request.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/03_Request.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/03_Request.mmd)
 
@@ -91,6 +97,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 
 ## 04 기획과 구현 범위 교차 검토
 
+<div><br></div>
+
 [담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | 검토 사례 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/04_Roles.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/04_Roles.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/04_Roles.mmd)
 
 ![기획과 구현 범위 교차 검토 — 시작 시 역할 선택과 진행 중 역할 변경을 별도 기능으로 구분했습니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/04_Roles.png)
@@ -106,6 +114,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 <a id="diagram-05"></a>
 
 ## 05 기획 변경과 중단 작업 복원
+
+<div><br></div>
 
 [개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | 격리 시험 재구성 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.mmd)
 
@@ -123,6 +133,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 
 ## 06 Unity 자동 검사와 직접 검수
 
+<div><br></div>
+
 [개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | Windows 실행 기록 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.mmd)
 
 ![Unity 자동 검사와 직접 검수 — 2026년 12월 11일 공용 PoC의 한 실행에서 네 단계를 확인했습니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.png)
@@ -138,6 +150,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 <a id="diagram-07"></a>
 
 ## 07 공용 도구의 중복 처리 검사
+
+<div><br></div>
 
 [핵심 시스템](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#systems) | 서로 다른 두 시험 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/07_Tools.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/07_Tools.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/07_Tools.mmd)
 
@@ -155,6 +169,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 
 ## 08 승인한 파일만 공개 동기화
 
+<div><br></div>
+
 [핵심 시스템](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#systems) | 햄포차 사례 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.mmd)
 
 ![승인한 파일만 공개 동기화 — 개발 기록을 한 곳에서 관리하고 공개 대상만 별도 저장소에 반영했습니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.png)
@@ -171,6 +187,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 
 ## 09 개발 환경별 역할과 권한
 
+<div><br></div>
+
 [담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | 개인 적용과 가상 시험 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.mmd)
 
 ![개발 환경별 역할과 권한 — 프로젝트의 소유권과 승인 주체에 따라 AI가 검토할 수 있는 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.png)
@@ -186,6 +204,8 @@ PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작�
 <a id="diagram-10"></a>
 
 ## 10 팀 프로젝트 확장 계획
+
+<div><br></div>
 
 [개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | 향후 계획 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/10_Roadmap.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/10_Roadmap.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/10_Roadmap.mmd)
 
