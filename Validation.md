@@ -1,0 +1,65 @@
+[홈](https://github.com/mjoon31/game-dev-pipeline-public/wiki) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
+
+# 환경별 검증 결과
+
+> AI 협업과 개발 도구
+
+[포트폴리오 상세 페이지 | 개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving)
+
+Unity에서 실행한 검사와 Android 실기기에서 직접 검수한 결과를 구분합니다. 검증 범위는 각 실행일의 환경과 버전에 한정됩니다.
+
+![Unity 자동 검사와 직접 검수 — 2026년 12월 11일 공용 PoC의 한 실행에서 네 단계를 확인했습니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.png)
+
+[도식 06 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-06) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/06_Unity.mmd)
+
+## 실행 기록
+
+- **2026.11.21 / Unity Edit Mode**
+  - 프리팹 규칙 3개 저장, 재실행 시 추가 0개, Undo 한 번으로 추가분 취소
+- **2026.12.07 / Unity URP**
+  - 테스트 도형을 여러 카메라에서 확인
+- **2026.12.11 / Windows**
+  - 두 프로토타입의 진입, 재시작, 목록 복귀 확인
+- **2026.12.11 / 새 Unity 프로젝트**
+  - 제작 도구 1.0.0의 배포본과 개발본에서 프리팹 1개 배치, 재실행 시 추가 0개 확인
+- **2026.12.11 / 새 Unity 프로젝트**
+  - 제작 도구와 검증 도구 1.1.0의 독립 설치와 재설치 확인
+- **2026.12.12 / Unity Play Mode**
+  - 포차 실내 충돌과 저장 위치 복원, 지역별 탈출 후 저장 확인
+- **2026.12.13 / Android**
+  - 배포 파일 검사와 개발자의 실기기 검수 및 게시 보고
+
+Windows 시험은 에셋 검사부터 빌드 실행까지 통과했습니다. 에셋 경고 1건과 라이선스 갱신, 종료 관련 메시지가 남았고 당시 소스 커밋은 기록하지 못했습니다. Android 배포 파일은 서명 관련 경고가 있었으며 기기별 세부 시험 결과는 따로 남기지 않았습니다.
+
+## 상세 페이지의 세 가지 문제 해결 사례
+
+### [선행 조건 변경](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff)
+
+- **입력과 절차** — 세 작업을 순서대로 완료한 뒤 첫 작업을 다시 열고 현재 상태와 이전 기록을 비교
+- **결과 해석** — 직접 연결된 두 번째 작업과 그 뒤의 세 번째 작업이 모두 대기로 전환됐습니다. 이전 기록은 보존됐습니다.
+
+### [씬 초기 구성](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools)
+
+- **입력과 절차** — 별도 Unity 프로젝트의 같은 씬과 부모 아래에서 배포본과 개발본을 각각 두 번 실행하고 저장 후 다시 열기
+- **결과 해석** — 두 버전 모두 다시 실행해도 소품이 늘어나지 않았습니다. 격자 등록 시험의 규칙 3개는 이 수치에 포함하지 않습니다.
+
+### [중단 작업 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Resume)
+
+- **입력과 절차** — QA를 끝내기 전 중단한 기록을 이전 대화 없이 읽고 시험을 마친 뒤 다음 작업의 상태 비교
+- **결과 해석** — 인계가 대기에서 착수 가능으로 바뀌었습니다. 별도 검토를 거쳐 실제 인계 완료를 기록했습니다.
+
+## AI 작업 관리
+
+2026년 12월 12일 [작업 의존성과 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff)을 포함한 격리 시험 10건을 통과했습니다. 12월 13일 역할별 작업 배정과 인계 절차를 다시 시험했습니다. 필수 정보가 빠진 요청을 거부하는지 확인했고, 작업을 중단한 뒤 복원하는 경우와 두 곳에서 동시에 저장하는 경우도 점검했습니다. 회사 1인 개발과 팀 개발을 가정한 모의 업무에서는 배정 조건과 기록 분리를 확인했습니다.
+
+<a id="skill-check"></a>
+
+## 공용 에셋 스킬 설치 확인
+
+2026년 12월 13일 [공용 에셋 프로젝트에 설치한 스킬 9개](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration#asset-skills)의 파일을 관리 원본과 대조해 내용이 일치하는 것을 확인했습니다. 이 검사는 설치 상태를 확인한 것으로 실제 결과물의 품질, 외부 서비스 연결과 게임 적용은 검증 범위에 포함되지 않습니다.
+
+[포차 실내 끼임 수정과 Android 검수](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Android-Review) | [공용 프로토타입 실행과 저장 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype)
+
+---
+
+다음 문서 | [손님 배치와 주문 판정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)

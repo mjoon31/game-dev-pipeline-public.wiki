@@ -1,0 +1,62 @@
+[홈](https://github.com/mjoon31/game-dev-pipeline-public/wiki) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
+
+# 게임 리뷰에서 작품별 Unity 프로젝트까지
+
+> 제작 과정
+
+[포트폴리오 상세 페이지 | 제작 과정](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow)
+
+![리뷰에서 첫 콘텐츠까지 — 한 판에서 확인할 질문을 정하고 플레이 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png)
+
+[도식 02 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.mmd)
+
+## 1. 리뷰와 조사
+
+플레이하면서 게임 구조와 콘텐츠, 재미를 느낀 순간을 기록합니다. 수익 모델과 이용자 반응을 조사해 [블로그](https://mjoon31.tistory.com)에 리뷰를 작성합니다. 자료를 직접 저장하고 기획에 사용할 때는 경험, 외부 조사, 아이디어의 출처를 구분합니다. 블로그 게시 전에도 기획과 캐릭터 제작에 필요한 자료를 참고할 수 있습니다.
+
+## 2. 초기 기획
+
+게임에서 가장 중요한 선택을 정하고 한 판에서 확인할 질문으로 바꿉니다. 예를 들어 시간 표시가 경로 선택에 영향을 주는지 알아보려면 두 경로는 그대로 두고 남은 시간을 보여주는 조건만 바꿉니다. 이 예시에서 선택한 경로는 기록으로, 선택한 이유는 플레이어의 설명으로 확인할 수 있습니다.
+
+## 3. Unity PoC
+
+공용 Unity 프로젝트에서 작품마다 한 판을 구현하고 자동 플레이로 진행이 막히는 구간을 확인합니다. 재미와 조작감은 직접 플레이한 뒤 판단합니다. 두 프로토타입의 기록에서는 자동 시험 결과까지 확인했으며, 직접 플레이에 따른 최종 채택 여부는 확인하지 못했습니다.
+
+## 4. 확장 기획
+
+채택한 규칙을 데이터, 화면 상태, 예외 처리와 테스트 조건으로 나눕니다. 새로 생긴 가설은 해당 구간부터 다시 시험합니다. 전체 콘텐츠를 설계한 범위와 실제 제작을 끝낸 범위는 따로 관리합니다.
+
+## 5. 본 제작
+
+작품별 Unity 프로젝트에 첫 콘텐츠를 구현합니다. 사용할 에셋과 도구 버전을 선택하고 규칙이 바뀌면 관련 기능을 다시 검사합니다. 다음 콘텐츠를 만들 때 반복되는 작업은 공용 도구로 분리할지 검토합니다.
+
+## 기획과 병행하는 캐릭터 제작
+
+- **ChatGPT 설정화** — 캐릭터의 비율, 색상과 특징을 정리합니다.
+- **Blender 모델링** — 설정화를 기준으로 메시를 만들고 실루엣을 확인합니다.
+- **Unity 프리팹** — 머티리얼을 적용하고 일곱 방향에서 외형을 비교합니다.
+
+프리뷰 기능은 테스트 도형으로 확인했습니다. 실제 캐릭터의 외형과 작품에 사용할 버전은 직접 결정합니다.
+
+[캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)
+
+<a id="game-assets"></a>
+
+## UI와 시각 효과, 오디오 제작
+
+캐릭터의 설정화와 3D 모델은 캐릭터 프로젝트에서 관리합니다. 화면 구성과 시각 효과, 오디오는 별도 공용 에셋 라이브러리에 제작 원본과 검수 기록, 승인된 버전을 구분해 보관하도록 구성했습니다.
+
+**아이템을 획득하는 순간**을 첫 비교 대상으로 계획했습니다. 아이템을 얻었다는 사실을 알아볼 수 있는지, 여러 번 획득해도 화면과 소리가 플레이를 방해하지 않는지 살펴봅니다.
+
+- **UI** — 획득한 아이템의 이름과 수량을 작은 화면에서도 읽을 수 있는지 확인합니다.
+- **시각 효과(VFX)** — 획득 위치를 알아볼 수 있고 입자 효과가 캐릭터나 알림을 가리지 않는지 봅니다.
+- **배경음악(BGM)** — 반복 구간이 자연스럽게 이어지고 효과음이 묻히지 않는지 듣습니다.
+- **효과음(SFX)** — 획득음이 화면의 반응과 맞는지, 연속 재생 시 소리가 과하게 겹치지 않는지 확인합니다.
+
+Unity에서 연결 상태와 재설치를 검사하고, 개발자가 실제 화면과 소리를 함께 확인한 뒤 작품에 사용할 버전을 결정하는 절차입니다. 현재는 [제작 스킬 설치와 점검](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration#asset-skills)까지 확인했습니다. 이 예시의 실제 제작, Unity 적용과 시청 및 청취 평가는 아직 진행하지 않았습니다.
+
+[공용 프로토타입 실행과 저장 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype)
+
+---
+
+다음 문서 | [도식 10종](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams)
