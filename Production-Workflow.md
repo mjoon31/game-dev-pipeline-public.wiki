@@ -10,35 +10,59 @@
 
 [도식 02 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.mmd)
 
+<p><br></p>
+
 ## 1. 리뷰와 조사
+
+<p><br></p>
 
 플레이하면서 게임 구조와 콘텐츠, 재미를 느낀 순간을 기록합니다. 수익 모델과 이용자 반응을 조사해 [블로그](https://mjoon31.tistory.com)에 리뷰를 작성합니다. 자료를 직접 저장하고 기획에 사용할 때는 경험, 외부 조사, 아이디어의 출처를 구분합니다. 블로그 게시 전에도 기획과 캐릭터 제작에 필요한 자료를 참고할 수 있습니다.
 
+<p><br></p>
+
 ## 2. 초기 기획
+
+<p><br></p>
 
 게임에서 가장 중요한 선택을 정하고 한 판에서 확인할 질문으로 바꿉니다.<br>
 예를 들어 시간 표시가 경로 선택에 영향을 주는지 알아보려면 두 경로는 그대로 두고 남은 시간을 보여주는 조건만 바꿉니다.<br>
 이 예시에서 선택한 경로는 기록으로, 선택한 이유는 플레이어의 설명으로 확인할 수 있습니다.
 
+<p><br></p>
+
 ## 3. Unity PoC
+
+<p><br></p>
 
 공용 Unity 프로젝트에서 작품마다 한 판을 구현하고 자동 플레이로 진행이 막히는 구간을 확인합니다.<br>
 재미와 조작감은 직접 플레이한 뒤 판단합니다.<br>
 두 프로토타입의 기록에서는 자동 시험 결과까지 확인했으며, 직접 플레이에 따른 최종 채택 여부는 확인하지 못했습니다.
 
+<p><br></p>
+
 ## 4. 확장 기획
+
+<p><br></p>
 
 채택한 규칙을 데이터, 화면 상태, 예외 처리와 테스트 조건으로 나눕니다.<br>
 새로 생긴 가설은 해당 구간부터 다시 시험합니다.<br>
 전체 콘텐츠를 설계한 범위와 실제 제작을 끝낸 범위는 따로 관리합니다.
 
+<p><br></p>
+
 ## 5. 본 제작
+
+<p><br></p>
 
 작품별 Unity 프로젝트에 첫 콘텐츠를 구현합니다.<br>
 사용할 에셋과 도구 버전을 선택하고 규칙이 바뀌면 관련 기능을 다시 검사합니다.<br>
 다음 콘텐츠를 만들 때 반복되는 작업은 공용 도구로 분리할지 검토합니다.
 
+<p><br></p>
+
 ## 기획과 병행하는 캐릭터 제작
+
+<p><br></p>
 
 - **ChatGPT 설정화** — 캐릭터의 비율, 색상과 특징을 정리합니다.
 - **Blender 모델링** — 설정화를 기준으로 메시를 만들고 실루엣을 확인합니다.
@@ -48,9 +72,13 @@
 
 [캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)
 
+<p><br></p>
+
 <a id="game-assets"></a>
 
 ## UI와 시각 효과, 오디오 제작
+
+<p><br></p>
 
 캐릭터의 설정화와 3D 모델은 캐릭터 프로젝트에서 관리합니다.<br>
 화면 구성과 시각 효과, 오디오는 별도 공용 에셋 라이브러리에 제작 원본과 검수 기록, 승인된 버전을 구분해 보관하도록 구성했습니다.

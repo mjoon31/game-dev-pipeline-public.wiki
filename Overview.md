@@ -18,7 +18,11 @@
 - **개발 인원** — 1명, 개인 프로젝트
 - **담당 작업** — 파이프라인 구조 설계, Codex 작업 관리, Unity 검증
 
+<p><br></p>
+
 ## 작업을 맡길 때
+
+<p><br></p>
 
 목표와 수정할 수 있는 범위, 유지할 동작, 완료를 판단할 조건을 함께 정합니다.<br>
 예를 들어 손님이 화면에 보이는 위치를 조정할 때 주문을 받을 수 있는 거리도 바꿀지 따로 정합니다.<br>
@@ -26,7 +30,11 @@
 
 [손님 배치와 주문 수락 범위 조정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)
 
+<p><br></p>
+
 ## 작업을 이어받을 때
+
+<p><br></p>
 
 확정한 규칙과 변경된 파일을 확인하고, 마지막 테스트가 어떤 버전에서 무엇을 검증했는지 대조합니다.<br>
 기획이 달라졌다면 영향을 받는 구현과 검증을 다시 엽니다.<br>
@@ -34,7 +42,11 @@
 
 [작업 상태 복원과 인계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff)
 
+<p><br></p>
+
 ## 다음 게임에 적용할 때
+
+<p><br></p>
 
 [공용 게임 에셋](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)은 화면과 소리에 필요한 제작 자료를 관리하고, 공용 에디터 도구는 Unity에서 반복하는 배치와 편집 작업을 담당합니다.
 

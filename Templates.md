@@ -10,6 +10,8 @@
 중간에 담당자가 바뀌거나 작업을 멈추면 인계서에 다음 행동을 남깁니다.<br>
 각 문서의 코드 블록만 복사하면 빈 양식으로 사용할 수 있습니다.
 
+<p><br></p>
+
 - **[작업 요청서](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Task-Request)** — 목표와 변경 범위 확정
   - 사례 — [손님 배치와 주문 수락 범위 조정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)
 - **[작업 인계서](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Task-Handoff)** — 중단 작업 재개와 담당자 변경

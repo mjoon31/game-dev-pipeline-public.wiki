@@ -13,7 +13,11 @@
 
 [도식 05 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-05) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.mmd)
 
+<p><br></p>
+
 ## 기획이 바뀌었을 때
+
+<p><br></p>
 
 이전 규칙을 기준으로 통과한 시험 결과를 새 규칙에 그대로 쓰지 않도록, 선행 작업이 다시 열리면 뒤따르는 작업도 대기 상태로 변경합니다.
 
@@ -27,7 +31,11 @@
 
 2026년 12월 12일 세 작업의 의존 관계를 시험한 결과를 게임 제작 단계로 재구성한 예시입니다.
 
+<p><br></p>
+
 ## 대화가 중단됐을 때
+
+<p><br></p>
 
 기획 검토가 끝나고 QA 결과가 남은 상태에서 작업을 중단했습니다.<br>
 이전 대화를 받지 않은 에이전트가 기록을 읽고 누락된 시험을 찾았습니다.<br>

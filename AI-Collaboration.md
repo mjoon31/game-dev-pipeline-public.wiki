@@ -14,7 +14,11 @@
 
 [도식 09 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-09) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.mmd)
 
+<p><br></p>
+
 ## 역할별 검토
+
+<p><br></p>
 
 - **작업 요청 (개발자)** — 목표, 수정할 파일과 유지할 동작, 완료 기준
 - **독립 검토 (기획)** — 제안한 규칙과 채택한 규칙
@@ -24,7 +28,11 @@
 
 직접 개발하는 작품에서는 C# 코드와 씬 구현을 개발자가 맡습니다. Codex의 역할은 읽기 전용 검토와 테스트 제안으로 제한합니다.
 
+<p><br></p>
+
 ## 프로젝트별 스킬
+
+<p><br></p>
 
 리뷰를 쓸 때는 자료의 출처를, Unity에서 기능을 만들 때는 게임 안에서 실제로 동작하는지를 확인합니다.<br>
 매번 같은 작업 기준을 설명하지 않도록 반복 절차를 Codex 스킬로 묶었습니다.<br>
@@ -38,9 +46,13 @@
 - **공용 게임 에셋** — UI와 시각 효과, 오디오 제작 및 통합 검수와 배포 준비
 - **에디터 도구** — 기존 기능 검색, 재사용할 도구 선정과 패키지 제작
 
+<p><br></p>
+
 <a id="asset-skills"></a>
 
 ## 공용 에셋 제작과 검수 스킬
+
+<p><br></p>
 
 공용 에셋 프로젝트에는 전용 스킬 6개와 공통 스킬 3개를 설치했습니다.
 
@@ -51,7 +63,11 @@
 
 [아이템 획득 예시](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)에서 각 스킬의 용도를 설명합니다. [설치 확인 범위](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation#skill-check)와 개별 에셋의 품질 평가는 따로 기록합니다.
 
+<p><br></p>
+
 ## 관련 교육
+
+<p><br></p>
 
 ### OpenAI Academy | Codex Pathway
 

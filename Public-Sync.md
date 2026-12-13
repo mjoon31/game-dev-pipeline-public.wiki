@@ -13,14 +13,22 @@
 
 [도식 08 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-08) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/08_Sync.mmd)
 
+<p><br></p>
+
 ## 공개 기준과 자동화
+
+<p><br></p>
 
 공개할 파일과 제외할 변경을 직접 정하고 초기 원격 권한 설정과 첫 푸시를 진행했습니다.<br>
 Codex는 파일을 동기화하고 반영 결과를 비교하는 작업을 구현했습니다.
 
 첫 실행 실패 후 권한 설정을 보완하고 다시 실행했습니다. 내부 자동화만 변경한 커밋은 공개 대상에서 제외했습니다.
 
+<p><br></p>
+
 ## 검증 결과
+
+<p><br></p>
 
 공개 저장소의 개발 브랜치에 반영한 **승인 파일 31개**가 모두 비공개 내용을 가린 원본과 일치했습니다.<br>
 해당 회차에는 기본 브랜치 병합을 진행하지 않았습니다.
