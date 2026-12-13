@@ -4,7 +4,7 @@
 
 > 작업 양식
 
-[담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | [관련 도식](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-04) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
+[담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | [관련 절차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-04) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
 
 기획, 실제 동작, 시험 기록을 나란히 놓고 어떤 범위까지 채택할지 판단합니다.<br>
 체크 표시는 검토 여부이며 기능의 합격 여부는 판정란에 적습니다.

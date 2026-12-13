@@ -4,10 +4,9 @@
 
 > 작업 양식
 
-[개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | [관련 도식](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-05) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
+[개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | [관련 절차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-05) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
 
-다음 담당자가 이전 대화 없이도 작업을 이어갈 수 있도록 완료 근거와 남은 조건을 기록합니다.<br>
-선행 작업이 바뀌면 영향을 받는 검사도 함께 표시합니다.
+다음 담당자가 이전 대화 없이도 작업을 이어갈 수 있도록 완료 근거와 남은 조건을 기록합니다.
 
 <p><br></p>
 
@@ -41,7 +40,6 @@
 
 - 자동 검사 결과 / 직접 확인한 내용:
 - 미실행 항목과 이유:
-- 선행 변경으로 다시 시험할 범위:
 - 재개 직후 가장 먼저 할 일:
 
 ## 인수 확인

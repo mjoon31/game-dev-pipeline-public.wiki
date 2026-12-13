@@ -7,7 +7,7 @@
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Overview"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Overview-side.svg" alt="파이프라인 개요"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-side.svg" alt="리뷰에서 Unity 제작까지"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-game-assets-side.svg" alt="UI, 시각 효과와 오디오"></a><br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Diagrams-side.svg" alt="도식 10종"></a><br>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Diagrams-side.svg" alt="구성과 절차"></a><br>
 
 </details>
 
@@ -20,18 +20,7 @@
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Git-Automation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Git-Automation-side.svg" alt="Git 자동화"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Unity-Editor-Tools-side.svg" alt="Unity 에디터 도구"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Work-Handoff-side.svg" alt="검증과 작업 인계"></a><br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-side.svg" alt="환경별 검증 결과"></a><br>
-
-</details>
-
-<details>
-<summary><strong>햄포차 적용 사례</strong></summary>
-
-<br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Orders-side.svg" alt="손님 배치와 주문 판정"></a><br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Public-Sync"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Public-Sync-side.svg" alt="승인 파일 동기화"></a><br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Grid-Registration"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Grid-Registration-side.svg" alt="프리팹 격자 등록"></a><br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Android-Review"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Android-Review-side.svg" alt="Android 실기기 검수"></a><br>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-side.svg" alt="파이프라인 검증 결과"></a><br>
 
 </details>
 

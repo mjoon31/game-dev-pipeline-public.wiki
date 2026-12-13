@@ -9,29 +9,28 @@
 작업마다 선행 조건과 완료 근거를 기록합니다.<br>
 새 대화에서는 저장된 상태와 실제 변경 파일, 테스트 결과를 대조해 남은 작업부터 재개합니다.
 
-![기획 변경과 중단 작업 복원 — 완료한 기록이 언제 다시 대기하고, 어떤 조건에서 다음 작업이 열리는지 비교합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.png)
+![중단 작업 복원과 인계 — 남아 있는 시험을 확인하고 결과를 기록한 뒤 인계합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/05_Handoff.png)
 
-[도식 05 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-05) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/05_Handoff.mmd)
-
-<p><br></p>
+[작업 복원 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-05) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/05_Handoff.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/05_Handoff.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/05_Handoff.mmd)
 
 <p><br></p>
 
-## 기획이 바뀌었을 때
+<p><br></p>
+
+## 검증 결과를 넘길 때
 
 <div><br></div>
 
-이전 규칙을 기준으로 통과한 시험 결과를 새 규칙에 그대로 쓰지 않도록, 선행 작업이 다시 열리면 뒤따르는 작업도 대기 상태로 변경합니다.
+저장 복원을 예로 들면 다음 담당자가 같은 조건으로 다시 확인할 수 있도록 세 가지를 남깁니다.
 
-| 시점 | 기획 | 구현 | 검증 |
-|---|---|---|---|
-| 검증 완료 | 완료 | 완료 | 완료 |
-| 재검토 시작 | 재검토 | 대기 | 대기 |
+1. **시작 상태** — 어느 버전에서 어떤 진행 상태를 저장했는지 기록합니다.
+2. **기대 결과와 실제 결과** — 불러온 뒤 일치해야 하는 값과 실제로 일치한 값을 대조합니다.
+3. **남은 확인** — 구현 담당자의 자체 시험, 다른 담당자의 기록 검토, 별도 환경에서의 재현 여부를 각각 표시합니다.
 
-기획에 직접 연결된 구현뿐 아니라 구현에 의존하는 검증까지 다시 대기합니다.<br>
-기존 결과는 이전 기록에서 확인할 수 있지만 새 기획의 완료 근거에서는 빠집니다.
+기록을 검토한 담당자가 직접 실행하지 않았다면 재현 항목은 미확인으로 남깁니다.
 
-2026년 12월 12일 세 작업의 의존 관계를 시험한 결과를 게임 제작 단계로 재구성한 예시입니다.
+예를 들어 귀환 보상의 저장은 확인했지만 재접속 시 중복 지급 여부가 미확인이라면, 다음 담당자에게 저장 직전의 보유량과 재접속 절차를 넘깁니다.<br>
+해당 조건을 확인하기 전까지 보상 검수를 완료로 처리하지 않습니다.
 
 <p><br></p>
 
@@ -48,8 +47,8 @@
 작업 복원, 동시 저장, 기록 손상 등을 포함한 격리 시험 10건이 통과했습니다.<br>
 개인 작업 기록은 같은 환경에서 마지막으로 저장한 범위까지 복원합니다.
 
-[작업 상태 복원과 인계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Resume) | [환경별 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)
+[작업 상태 복원과 인계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Resume) | [파이프라인 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
 
 ---
 
-다음 문서 | [환경별 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)
+다음 문서 | [파이프라인 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)

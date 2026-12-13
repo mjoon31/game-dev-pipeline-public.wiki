@@ -7,7 +7,7 @@
 [프로젝트 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) | [공용 에디터 도구](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools) | [문서 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
 
 게임마다 필요한 클라우드 저장이나 광고 기능을 Unity 에디터에서 선택하고, 기존 프로젝트와 충돌하는 설정을 적용 전에 확인할 수 있도록 설계했습니다.<br>
-햄포차의 Firebase 저장과 복원, AdMob 보상형 광고를 첫 검토 사례로 삼았습니다.
+Firebase 저장과 복원, AdMob 보상형 광고를 연동 설계의 예로 사용합니다.
 
 **현재는 설계 단계입니다.** 공용 도구 구현과 실제 프로젝트 적용, 기기별 연동 시험은 아직 진행하지 않았습니다.
 
@@ -52,7 +52,9 @@
 
 <div><br></div>
 
-SDK 설치 확인, Android와 iOS 빌드, 실제 기기에서의 기능 시험을 각각 기록합니다. 테스트 환경이 없는 항목은 미실행으로 남깁니다. 서버 배포와 데이터베이스 권한, 운영 키 관리는 별도 절차로 둡니다.
+SDK 설치 확인, Android와 iOS 빌드, 실제 기기에서의 기능 시험을 각각 기록합니다.<br>
+테스트 환경이 없는 항목은 미실행으로 남깁니다.<br>
+서버 배포와 데이터베이스 권한, 운영 키 관리는 별도 절차로 둡니다.
 
 ---
 

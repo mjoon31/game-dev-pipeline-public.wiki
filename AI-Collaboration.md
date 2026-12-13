@@ -10,9 +10,9 @@
 총괄 에이전트는 선행 작업을 확인하고 독립적으로 조사할 수 있는 범위만 나눕니다.<br>
 작은 수정은 한 대화에서 마칩니다.
 
-![개발 환경별 역할과 권한 — 프로젝트의 소유권과 승인 주체에 따라 AI가 검토할 수 있는 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.png)
+![개발 환경별 역할과 권한 — 프로젝트의 소유권과 승인 주체에 따라 AI가 검토할 수 있는 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/09_Profiles.png)
 
-[도식 09 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-09) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/09_Profiles.mmd)
+[개발 환경별 운영 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-09) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/09_Profiles.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/09_Profiles.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/09_Profiles.mmd)
 
 <p><br></p>
 
@@ -28,7 +28,48 @@
 - **독립 검토 (QA)** — 테스트가 확인한 범위와 미실행 조건
 - **결과 검토 (개발자)** — 자료별 차이를 대조하고 직접 플레이한 뒤 채택 여부 결정
 
-직접 개발하는 작품에서는 C# 코드와 씬 구현을 개발자가 맡습니다. Codex의 역할은 읽기 전용 검토와 테스트 제안으로 제한합니다.
+직접 개발하는 작품에서는 C# 코드와 씬 구현을 개발자가 맡습니다.<br>
+Codex의 역할은 읽기 전용 검토와 테스트 제안으로 제한합니다.
+
+<p><br></p>
+
+<p><br></p>
+
+## AI가 요청한 작업을 수행했는지 확인하는 독립 QA
+
+<div><br></div>
+
+작은 수정은 구현 담당자가 직접 확인합니다.<br>
+여러 시스템이 연결되는 기능은 구현에 참여하지 않은 담당자가 별도 대화에서 검토합니다.
+
+1. **요청을 확인 가능한 동작으로 정리합니다.** 개발자가 원래 목적과 변경 범위, 유지할 동작, 실패 조건을 정합니다. QA 담당자는 어떤 상태에서 무엇을 실행하고 어떤 결과를 볼지 정합니다.
+2. **구현 담당자의 결론을 보기 전에 먼저 판정합니다.** QA 담당자는 원래 요청을 기준으로 변경 내역과 실행 기록을 읽습니다. 대상 버전과 환경이 맞는지, 실제로 해당 동작을 실행했는지 항목별로 확인합니다.
+3. **완료 보고와 대조합니다.** 기대와 다르게 동작하면 재현 조건을 구현 담당자에게 돌려보냅니다. 기록이 없으면 미확인으로 남기고 필요한 시험을 지정합니다. 수정 후에는 실패한 조건과 영향을 받는 기존 동작을 다시 검사합니다.
+4. **중요한 기능은 독립적으로 실행합니다.** 저장, 보상, 배포처럼 오류의 영향이 큰 작업은 다른 담당자가 같은 승인 버전에서 직접 재현한 결과를 따로 기록합니다.
+
+<p><br></p>
+
+<p><br></p>
+
+### 기획 예시에서 이어지는 검수
+
+<div><br></div>
+
+[귀환 규칙](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)을 구현한 AI가 정상 귀환 후 보상 화면을 보여줬다고 가정합니다.<br>
+이 화면으로 확인되는 것은 보상 표시입니다.<br>
+실제 보유량이 늘었는지, 시간 초과 시 지급되지 않는지, 저장 후 다시 접속해도 한 번만 반영되는지는 각각 전후 값을 대조해야 합니다.
+
+<p><br></p>
+
+<p><br></p>
+
+### 실제 검토 | 시작 역할 선택과 진행 중 역할 변경
+
+<div><br></div>
+
+[기획서, 게임 코드와 실행 기록을 대조한 사례](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review)에서는 시작 역할을 달리해 마지막 전투까지 진행한 기록을 확인했습니다.<br>
+진행 중 역할 변경은 후속 제안이어서 이번 완료 범위에서 제외했습니다.<br>
+기존 자료를 독립적으로 검토한 사례이며 새 빌드에서 재현한 결과는 없습니다.
 
 <p><br></p>
 
@@ -67,7 +108,8 @@
 - **배포 준비 1개** — 승인된 버전의 구성과 적용 대상을 확인하고 요청받은 범위에서 패키지 준비를 돕습니다.
 - **공통 3개** — Git 변경 점검, 작업 인계, Unity 검증에 사용합니다.
 
-[아이템 획득 예시](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)에서 각 스킬의 용도를 설명합니다. [설치 확인 범위](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation#skill-check)와 개별 에셋의 품질 평가는 따로 기록합니다.
+[아이템 획득 예시](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)에서 각 스킬의 용도를 설명합니다.<br>
+[설치 확인 범위](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation#skill-check)와 개별 에셋의 품질 평가는 따로 기록합니다.
 
 <p><br></p>
 
@@ -77,6 +119,8 @@
 
 ### OpenAI Academy | Codex Pathway
 
+<div><br></div>
+
 2026년 12월 12일 OpenAI Academy의 Build with AI - Codex Pathway 과정을 수료했습니다.
 
 - **Get Started with Codex** — 코드 구조 파악과 버그 수정, 기능 구현
@@ -85,6 +129,9 @@
 
 [Build with AI - Codex Pathway 수료증](https://oaiacademy.credential.net/4f9a2788-a271-4d18-aa24-e113ba09553d)
 
+[포트폴리오 교육 및 자료](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#resources)
+
+[기획과 구현 범위 교차 검토](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
 
 ---
 

@@ -4,7 +4,7 @@
 
 > 확장 설계
 
-[프로젝트 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) | [팀 확장 도식](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-10) | [문서 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
+[프로젝트 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) | [팀 확장 절차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-10) | [문서 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
 
 작업을 다른 사람이 이어받았을 때 같은 조건으로 문제를 재현하고, 어떤 결과까지 확인했는지 판단할 수 있도록 팀 개발 절차를 설계했습니다.
 
@@ -22,7 +22,9 @@
 체크포인트를 저장한 직후 연결이 끊긴 상황을 가정합니다.<br>
 다음 담당자는 화면에 보상이 한 번 표시됐다는 기록만으로 실제 저장도 한 번만 이뤄졌는지 판단하기 어렵습니다.
 
-Unity 담당은 재접속 후 화면을, 백엔드 담당은 재요청 처리 결과를, DB 담당은 저장된 완료 기록과 지급 건수를 확인합니다. QA는 세 결과가 같은 시험에서 나온 것인지 대조합니다. 마지막으로 다른 담당자가 이전 대화 없이 남은 검사를 찾아 이어갈 수 있는지 확인합니다.
+Unity 담당은 재접속 후 화면을, 백엔드 담당은 재요청 처리 결과를, DB 담당은 저장된 완료 기록과 지급 건수를 확인합니다.<br>
+QA는 세 결과가 같은 시험에서 나온 것인지 대조합니다.<br>
+마지막으로 다른 담당자가 이전 대화 없이 남은 검사를 찾아 이어갈 수 있는지 확인합니다.
 
 [체크포인트 저장과 복원 협업 사례](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Client-Backend-DB)
 

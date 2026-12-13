@@ -4,7 +4,7 @@
 
 > 작업 양식
 
-[개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | [씬 배치 도식](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-07) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
+[개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | [씬 배치 절차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-07) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
 
 같은 환경에서 다시 시험할 수 있도록 실행 조건과 관찰 결과를 구분합니다.<br>
 실행하지 않은 항목은 미실행, 기록으로 판단할 수 없는 항목은 미확인으로 남깁니다.
@@ -50,10 +50,10 @@
 
 <div><br></div>
 
-**2026년 12월 11일 Windows 씬 배치 시험**에서는 첫 실행에 프리팹 1개를 배치했고 재실행 시 추가는 0개였습니다. 씬을 다시 열어도 직접 조정한 위치와 참조가 유지됐습니다. 격자 등록 규칙 3개는 다른 시험에 기록합니다. [공용 도구의 씬 배치 검증](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools)
+**2026년 12월 11일 Windows 씬 배치 시험**에서는 첫 실행에 프리팹 1개를 배치했고 재실행 시 추가는 0개였습니다. 씬을 다시 열어도 직접 조정한 위치와 참조가 유지됐습니다. 격자 등록 규칙 3개는 다른 시험에 기록합니다. [공용 도구의 씬 배치 검증](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)
 
-**Android 업데이트**에서는 패키지 검사와 직접 검수한 사실을 구분합니다. 당시 기기 모델과 기기별 세부 결과는 미확인입니다. [Android 검수 기록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Android-Review)
+[저장소 목차](https://github.com/mjoon31/game-dev-pipeline-public)
 
 ---
 
-[홈](https://github.com/mjoon31/game-dev-pipeline-public/wiki) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
+다음 문서 | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)

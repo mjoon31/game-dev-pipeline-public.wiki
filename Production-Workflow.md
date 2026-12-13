@@ -6,9 +6,9 @@
 
 [포트폴리오 상세 페이지 | 제작 과정](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow)
 
-![리뷰에서 첫 콘텐츠까지 — 한 판에서 확인할 질문을 정하고 플레이 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png)
+![리뷰에서 첫 콘텐츠까지 — 한 판에서 확인할 질문을 정하고 플레이 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.png)
 
-[도식 02 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/02_Workflow.mmd)
+[제작 절차 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.mmd)
 
 <p><br></p>
 
@@ -18,7 +18,10 @@
 
 <div><br></div>
 
-플레이하면서 게임 구조와 콘텐츠, 재미를 느낀 순간을 기록합니다. 수익 모델과 이용자 반응을 조사해 [블로그](https://mjoon31.tistory.com)에 리뷰를 작성합니다. 자료를 직접 저장하고 기획에 사용할 때는 경험, 외부 조사, 아이디어의 출처를 구분합니다. 블로그 게시 전에도 기획과 캐릭터 제작에 필요한 자료를 참고할 수 있습니다.
+플레이할 때 반복하는 행동과 기억에 남은 선택을 기록합니다.<br>
+비슷한 게임의 이용자 평가를 조사해 [블로그](https://mjoon31.tistory.com)에 리뷰를 작성합니다.<br>
+기획에 활용할 때는 직접 경험한 내용, 외부 자료, 새로 떠올린 아이디어를 구분합니다.<br>
+게시 전에도 기획과 캐릭터 제작에 참고할 수 있습니다.
 
 <p><br></p>
 
@@ -28,9 +31,21 @@
 
 <div><br></div>
 
-게임에서 가장 중요한 선택을 정하고 한 판에서 확인할 질문으로 바꿉니다.<br>
-예를 들어 시간 표시가 경로 선택에 영향을 주는지 알아보려면 두 경로는 그대로 두고 남은 시간을 보여주는 조건만 바꿉니다.<br>
-이 예시에서 선택한 경로는 기록으로, 선택한 이유는 플레이어의 설명으로 확인할 수 있습니다.
+비슷한 게임에서 플레이어가 반복해서 즐긴 행동과 금방 흥미를 잃은 이유를 함께 조사합니다.<br>
+아이디어마다 기존 게임과 달라지는 선택, 그 차이를 확인할 최소 분량, 혼자 완성할 수 있는 범위를 정리합니다.
+
+<p><br></p>
+
+<p><br></p>
+
+### 기획 예시 | 지금 돌아갈까, 한 곳 더 들를까?
+
+<div><br></div>
+
+제한 시간 안에 물건을 가져오는 게임을 가정합니다.<br>
+일찍 돌아오면 지금까지 모은 물건을 확보하고, 먼 곳에 들르면 더 많이 얻을 수 있지만 늦으면 모두 잃습니다.
+
+**확인할 가설은 짐이 늘어날수록 같은 갈림길에서도 돌아갈지 더 탐색할지 고민하게 된다는 것입니다.** 매번 가까운 길이 유리하다면 맵을 늘려도 같은 선택만 반복하게 됩니다. 이 차이를 먼저 확인하기 위해 갈림길 하나와 남은 시간, 짐의 가치, 귀환 결과만 구현합니다.
 
 <p><br></p>
 
@@ -40,9 +55,33 @@
 
 <div><br></div>
 
-공용 Unity 프로젝트에서 작품마다 한 판을 구현하고 자동 플레이로 진행이 막히는 구간을 확인합니다.<br>
-재미와 조작감은 직접 플레이한 뒤 판단합니다.<br>
-두 프로토타입의 기록에서는 자동 시험 결과까지 확인했으며, 직접 플레이에 따른 최종 채택 여부는 확인하지 못했습니다.
+공용 Unity 프로젝트에서 대표 한 판을 만듭니다.<br>
+위 예시에서는 길과 남은 시간을 고정하고 들고 있는 짐의 가치만 바꿉니다.
+
+- **규칙 확인** — 제시간에 도착하면 물건을 확보하고 시간 초과 시 잃는지 검사합니다. 재시작하면 이전 판의 짐이 남지 않아야 합니다.
+- **직접 플레이** — 개발자와 처음 접한 플레이어의 기록을 구분합니다. 갈림길에서 내린 결정과 그 이유를 듣고, 다음 판을 자발적으로 시작했을 때 무엇을 바꿨는지 기록합니다.
+- **해석** — 길을 바꿨더라도 길을 잘못 알아본 경우와 짐을 잃기 싫어서 돌아온 경우를 구분합니다.
+
+<p><br></p>
+
+<p><br></p>
+
+### 한 판을 확인한 뒤의 결정
+
+<div><br></div>
+
+| 판단 | 관찰한 조건 | 다음 작업 |
+| --- | --- | --- |
+| 상세 기획 진행 | 짐의 가치에 따라 전략을 바꾸고 다른 선택도 시도한다 | 귀환 규칙을 확정하고 다음 구간의 보상과 위험을 설계한다 |
+| 재시험 | 어떤 물건을 잃는지 몰라 선택의 이유를 판단하기 어렵다 | 잃을 물건의 표시만 바꿔 다시 관찰한다 |
+| 보류 | 규칙을 이해해도 한 경로만 유리하거나 매번 새 맵을 만들어야 흥미가 유지된다 | 다른 선택이 유효해질 조건과 제작 가능한 분량을 다시 정한다 |
+
+대표 플레이 평가표에는 재미, 선택과 결과, 성장, 차별성, 완성 가능성 등 11개 항목이 있습니다.<br>
+확인하지 못한 항목은 0점으로 처리하지 않고 100점 기준의 총점 판정을 보류합니다.
+
+위 상황은 판단 방법을 설명하기 위한 예시입니다.<br>
+[실제 공용 PoC 실행 기록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype)은 실행과 저장 복원 범위를 보여줍니다.<br>
+플레이어가 느낀 재미나 본 제작 채택 여부는 이 기록만으로 판단할 수 없습니다.
 
 <p><br></p>
 
@@ -76,13 +115,17 @@
 
 <div><br></div>
 
+작품의 콘셉트와 화면 구성에 맞춰 제작 방식을 정합니다.<br>
+아래는 3D 캐릭터를 제작하는 예시입니다.
+
 - **ChatGPT 설정화** — 캐릭터의 비율, 색상과 특징을 정리합니다.
 - **Blender 모델링** — 설정화를 기준으로 메시를 만들고 실루엣을 확인합니다.
 - **Unity 프리팹** — 머티리얼을 적용하고 일곱 방향에서 외형을 비교합니다.
 
-프리뷰 기능은 테스트 도형으로 확인했습니다. 실제 캐릭터의 외형과 작품에 사용할 버전은 직접 결정합니다.
+프리뷰 기능은 테스트 도형으로 확인했습니다.<br>
+실제 캐릭터의 외형과 작품에 사용할 버전은 직접 결정합니다.
 
-[캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)
+[프로젝트별 캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)
 
 <p><br></p>
 
@@ -104,10 +147,12 @@
 - **배경음악(BGM)** — 반복 구간이 자연스럽게 이어지고 효과음이 묻히지 않는지 듣습니다.
 - **효과음(SFX)** — 획득음이 화면의 반응과 맞는지, 연속 재생 시 소리가 과하게 겹치지 않는지 확인합니다.
 
-Unity에서 연결 상태와 재설치를 검사하고, 개발자가 실제 화면과 소리를 함께 확인한 뒤 작품에 사용할 버전을 결정하는 절차입니다. 현재는 [제작 스킬 설치와 점검](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration#asset-skills)까지 확인했습니다. 이 예시의 실제 제작, Unity 적용과 시청 및 청취 평가는 아직 진행하지 않았습니다.
+Unity에서 연결 상태와 재설치를 검사하고, 개발자가 실제 화면과 소리를 함께 확인한 뒤 작품에 사용할 버전을 결정하는 절차입니다.<br>
+현재는 [제작 스킬 설치와 점검](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration#asset-skills)까지 확인했습니다.<br>
+이 예시의 실제 제작, Unity 적용과 시청 및 청취 평가는 아직 진행하지 않았습니다.
 
-[공용 프로토타입 실행과 저장 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype)
+[공용 프로토타입 실행과 저장 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
 
 ---
 
-다음 문서 | [도식 10종](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams)
+다음 문서 | [구성과 절차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams)
