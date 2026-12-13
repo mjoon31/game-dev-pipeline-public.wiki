@@ -7,9 +7,9 @@
 
 <p><br></p>
 
-## 제작 흐름
-
 <p><br></p>
+
+## 제작 흐름
 
 ![게임 리뷰와 기획, Unity 제작 및 검증 과정을 연결한 전체 도식](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/01_Pipeline.png)
 
@@ -19,13 +19,15 @@
 
 <p><br></p>
 
-## 개발 과정에서 해결한 문제
-
 <p><br></p>
+
+## 개발 과정에서 해결한 문제
 
 ### 손님이 화면 밖으로 나가거나 주문이 잘 잡히지 않을 때
 
 햄포차에서 손님 배치와 주문 판정 범위를 각각 조정했습니다. [화면 위치와 주문 거리 검사](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)에서 실제 확인한 조건과 실기기에서 남은 검사를 구분했습니다.
+
+<p><br></p>
 
 <p><br></p>
 
@@ -35,15 +37,17 @@
 
 <p><br></p>
 
+<p><br></p>
+
 ### 기획이 바뀌거나 작업이 중단됐을 때
 
 [기획을 다시 검토한 경우](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff)와 [중단된 작업을 이어받은 경우](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Resume)를 따로 정리했습니다. 시험을 마친 뒤 다음 담당자가 착수할 수 있는 시점도 확인합니다.
 
 <p><br></p>
 
-## 검증 기록과 확장 계획
-
 <p><br></p>
+
+## 검증 기록과 확장 계획
 
 - [환경별 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation) — Unity, Windows, Android에서 확인한 범위와 남은 항목
 - [향후 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) — 캐릭터 스타일, SDK 연동, 서버 협업과 팀 운영 설계

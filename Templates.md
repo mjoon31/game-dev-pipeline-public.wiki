@@ -12,6 +12,8 @@
 
 <p><br></p>
 
+<p><br></p>
+
 - **[작업 요청서](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Task-Request)** — 목표와 변경 범위 확정
   - 사례 — [손님 배치와 주문 수락 범위 조정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)
 - **[작업 인계서](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Task-Handoff)** — 중단 작업 재개와 담당자 변경
