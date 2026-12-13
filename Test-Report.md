@@ -6,7 +6,8 @@
 
 [개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | [씬 배치 도식](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-07) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
 
-같은 환경에서 다시 시험할 수 있도록 실행 조건과 관찰 결과를 구분합니다. 실행하지 않은 항목은 미실행, 기록으로 판단할 수 없는 항목은 미확인으로 남깁니다.
+같은 환경에서 다시 시험할 수 있도록 실행 조건과 관찰 결과를 구분합니다.<br>
+실행하지 않은 항목은 미실행, 기록으로 판단할 수 없는 항목은 미확인으로 남깁니다.
 
 ## 복사용 양식
 

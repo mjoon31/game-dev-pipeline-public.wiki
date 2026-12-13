@@ -6,7 +6,8 @@
 
 [담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | [관련 도식](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-03) | [양식 목록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
 
-기능을 변경하기 전에 직접 결정한 기준과 Codex가 수정해도 되는 범위를 구분합니다. 인계할 때는 같은 작업 이름과 기준 버전을 사용합니다.
+기능을 변경하기 전에 직접 결정한 기준과 Codex가 수정해도 되는 범위를 구분합니다.<br>
+인계할 때는 같은 작업 이름과 기준 버전을 사용합니다.
 
 ## 복사용 양식
 

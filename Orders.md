@@ -6,7 +6,8 @@
 
 [포트폴리오 상세 페이지 | 담당 작업](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions)
 
-햄포차의 실내 손님 배치와 주문 수락 범위를 각각 조정한 사례입니다. 손님이 화면에 보이는 위치와 플레이어가 주문을 받을 수 있는 거리를 별도로 설정했습니다.
+햄포차의 실내 손님 배치와 주문 수락 범위를 각각 조정한 사례입니다.<br>
+손님이 화면에 보이는 위치와 플레이어가 주문을 받을 수 있는 거리를 별도로 설정했습니다.
 
 ![Codex 작업 요청과 검수 — 손님이 보이는 위치와 주문을 받는 범위를 각각 확인했습니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Diagrams/03_Request.png)
 

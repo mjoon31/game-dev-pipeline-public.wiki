@@ -6,7 +6,9 @@
 
 [포트폴리오 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/) | [저장소 목차](https://github.com/mjoon31/game-dev-pipeline-public) | [작업 양식 4종](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)
 
-각 도식에 상세 페이지의 해당 구간과 실제 개발 기록을 연결했습니다. 그림은 작업 순서와 판단 기준을 설명하기 위해 다시 그렸습니다. 시험 결과는 연결된 문서에 기재된 환경과 버전에 한정됩니다.
+각 도식에 상세 페이지의 해당 구간과 실제 개발 기록을 연결했습니다.<br>
+그림은 작업 순서와 판단 기준을 설명하기 위해 다시 그렸습니다.<br>
+시험 결과는 연결된 문서에 기재된 환경과 버전에 한정됩니다.
 
 PNG는 이미지로 저장할 때, SVG는 확대해서 볼 때, Mermaid는 작업 순서를 수정할 때 사용할 수 있습니다. Mermaid의 배치는 렌더링 환경에 따라 달라집니다.
 

@@ -6,7 +6,9 @@
 
 [포트폴리오 상세 페이지](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#contributions) | [저장소 목차](https://github.com/mjoon31/game-dev-pipeline-public) | [도식 10종](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams)
 
-작업을 요청할 때 완료 조건을 정하고, 시험 결과를 기록한 뒤 검수에서 채택 범위를 판단합니다. 중간에 담당자가 바뀌거나 작업을 멈추면 인계서에 다음 행동을 남깁니다. 각 문서의 코드 블록만 복사하면 빈 양식으로 사용할 수 있습니다.
+작업을 요청할 때 완료 조건을 정하고, 시험 결과를 기록한 뒤 검수에서 채택 범위를 판단합니다.<br>
+중간에 담당자가 바뀌거나 작업을 멈추면 인계서에 다음 행동을 남깁니다.<br>
+각 문서의 코드 블록만 복사하면 빈 양식으로 사용할 수 있습니다.
 
 - **[작업 요청서](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Task-Request)** — 목표와 변경 범위 확정
   - 사례 — [손님 배치와 주문 수락 범위 조정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Orders)
