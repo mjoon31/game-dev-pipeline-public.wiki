@@ -1,6 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/281b224a7e2a491835950a2fe6e3b1bab950c3b0/Assets/game-production-pipeline.svg" width="150" height="150" alt="게임 제작 파이프라인"></p>
 
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Home-top.svg" alt="홈"></a> | <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Contents-top.svg" alt="전체 목차"></a>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Home-top.svg" alt="홈"></a> <sup>|</sup> <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Contents-top.svg" alt="전체 목차"></a>
 
 # 전체 목차
 

@@ -1,4 +1,4 @@
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Home-top.svg" alt="홈"></a> | <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Contents-top.svg" alt="전체 목차"></a>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Home-top.svg" alt="홈"></a> <sup>|</sup> <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Contents-top.svg" alt="전체 목차"></a>
 
 <details open>
 <summary><strong>제작 과정</strong></summary>
