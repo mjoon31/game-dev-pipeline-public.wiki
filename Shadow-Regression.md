@@ -1,12 +1,12 @@
 [홈](https://github.com/mjoon31/game-dev-pipeline-public/wiki) | [전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)
 
-# 나무 그림자를 고칠 때 몬스터와 풀까지 확인하는 방법
+# AI 수정 범위 통제와 기존 기능의 회귀 방지
 
-> AI 협업과 개발 도구 | 변경 범위 검증
+> AI 협업과 개발 도구 | 변경 통제와 독립 QA
 
 [포트폴리오 상세 페이지 | 사례 4](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#shadow-regression)
 
-햄포차의 나무 그림자 사례를 바탕으로 AI에 수정을 맡기기 전에 **변경 범위와 검수 기준**을 정하도록 했습니다.<br>아래는 햄포차의 숲 화면으로 검수 기준을 설명한 예시입니다.
+AI에 작업을 맡기기 전에 **수정할 범위와 유지할 동작**을 정합니다. 작업 후에는 독립 QA가 변경 내역과 실행 기록을 대조해 기존 기능에 문제가 생겼는지 확인합니다.<br>햄포차에서 나무 그림자를 고치다 몬스터와 풀의 그림자까지 달라진 사례를 바탕으로 이 절차를 보완했습니다.
 
 <details open>
 <summary><strong>나무</strong></summary>

@@ -9,7 +9,7 @@
 기획을 시험할 수 있는지, 구현 결과를 다른 담당자가 확인할 수 있는지, 작업을 중단해도 다음 단계로 이어지는지 점검했습니다.<br>
 아래 결과는 각 시험 당시의 버전과 환경에 한정됩니다.
 
-[그림자 변경 범위 검증](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression)에서는 수정 범위를 정하고 기존 동작을 확인하는 방법을 햄포차의 숲 화면으로 설명합니다.
+[변경 통제와 회귀 방지](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression)에서는 수정 범위를 정하고 기존 동작을 확인하는 방법을 햄포차의 숲 화면으로 설명합니다.
 
 <p><br></p>
 

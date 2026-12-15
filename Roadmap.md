@@ -6,12 +6,12 @@
 
 [포트폴리오 상세 페이지 | 개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving)
 
-개인 개발에서 사용한 제작 절차를 다른 작품과 팀 환경에 적용하기 위한 계획입니다.<br>
+다른 작품이나 팀 환경에서 필요한 절차를 검토할 때 참고할 수 있는 예시입니다.<br>
 회사 1인 개발과 팀 개발을 가정한 모의 업무에서 배정 조건과 기록 분리를 시험했습니다.
 
-![팀 프로젝트 확장 계획 — 한 기능을 시범 적용하고 실제 병목에 따라 다음 검증 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.png)
+![팀 프로젝트 확장 계획 — 한 기능을 시범 적용하고 실제 병목에 따라 다음 검증 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.png)
 
-[팀 확장 계획 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-10) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.mmd)
+[팀 확장 계획 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-10) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.mmd)
 
 <p><br></p>
 

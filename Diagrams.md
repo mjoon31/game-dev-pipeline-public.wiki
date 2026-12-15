@@ -213,12 +213,11 @@ Mermaid의 배치는 렌더링 환경에 따라 달라집니다.
 
 <div><br></div>
 
-[개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | 향후 계획 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.mmd)
+[개발과 문제 해결](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#problem-solving) | 향후 계획 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.mmd)
 
-![팀 프로젝트 확장 계획 — 한 기능을 시범 적용하고 실제 병목에 따라 다음 검증 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/10_Roadmap.png)
+![팀 프로젝트 확장 계획 — 한 기능을 시범 적용하고 실제 병목에 따라 다음 검증 범위를 정합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/37b3dc17e794b9a505a508e0049900b43ed3d423/Diagrams/10_Roadmap.png)
 
-실제 팀 정책과 코드 리뷰 절차에 맞춰 적용할 계획입니다.<br>
-현재 팀 도입 실적은 없습니다.
+팀의 정책과 코드 리뷰 절차를 우선합니다. 아래 예시는 실제 팀에서 검증하지 않았습니다.
 
 [프로젝트 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) | [현재 시험한 범위](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)
 

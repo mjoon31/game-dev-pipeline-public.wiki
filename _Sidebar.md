@@ -21,7 +21,7 @@
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Unity-Editor-Tools-side.svg" alt="Unity 에디터 도구"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Work-Handoff-side.svg" alt="검증과 작업 인계"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-side.svg" alt="파이프라인 검증 결과"></a><br>
-<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Shadow-Regression-side.svg" alt="변경 범위 검증"></a><br>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Shadow-Regression-side.svg" alt="변경 통제와 회귀 방지"></a><br>
 
 </details>
 
