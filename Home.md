@@ -1,6 +1,6 @@
 # 게임 제작 파이프라인
 
-게임 리뷰에서 찾은 아이디어를 Unity에서 한 판으로 구현하고, 검증한 작업 절차와 도구를 다음 게임에 활용합니다.<br>
+게임 리뷰에서 찾은 아이디어를 Unity에서 핵심 플레이로 구현하고, 검증한 작업 절차와 도구를 다음 게임에 활용합니다.<br>
 이 Wiki에는 직접 정한 기준, Codex와 나눈 작업, 실제 시험에서 확인한 범위를 정리했습니다.
 
 **[전체 목차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Contents)**  /  [구성과 절차](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams)  /  [작업 양식 4종](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Templates)  /  [저장소 소개](https://github.com/mjoon31/game-dev-pipeline-public)
@@ -13,9 +13,9 @@
 
 <div><br></div>
 
-![게임 리뷰와 기획, Unity 제작 및 검증 과정을 연결한 전체 구성](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/01_Pipeline.png)
+![게임 리뷰와 기획, Unity 제작 및 검증 과정을 연결한 전체 구성](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.png)
 
-- **[리뷰에서 첫 콘텐츠까지](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)** — 대표 한 판을 직접 플레이하고 상세 기획 진행, 재시험, 보류를 결정합니다.
+- **[리뷰에서 첫 콘텐츠까지](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)** — 대표 플레이 구간을 직접 체험하고 상세 기획 진행, 재시험, 보류를 결정합니다.
 - **[캐릭터와 공용 에셋](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)** — 캐릭터 모델 검토와 UI, 시각 효과, 오디오의 제작 절차를 구분합니다.
 - **[Codex와 역할 분담](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration)** — 작업 범위를 정하고 기획, 구현, 검증 결과를 대조합니다.
 
@@ -29,7 +29,7 @@
 
 <div><br></div>
 
-[대표 한 판](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)에서 선택이 달라지는 이유를 관찰하고 계획한 분량까지 재미를 이어갈 수 있는지 살펴봅니다.
+[핵심 플레이](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)에서 선택이 달라지는 이유를 관찰하고 계획한 분량까지 재미를 이어갈 수 있는지 살펴봅니다.
 
 <p><br></p>
 

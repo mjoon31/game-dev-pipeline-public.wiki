@@ -44,9 +44,9 @@ Mermaid의 배치는 렌더링 환경에 따라 달라집니다.
 
 <div><br></div>
 
-[프로젝트 개요](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#overview) | 운영 구조 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/01_Pipeline.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/01_Pipeline.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/01_Pipeline.mmd)
+[프로젝트 개요](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#overview) | 운영 구조 | [PNG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.png) | [SVG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.svg) | [Mermaid](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.mmd)
 
-![게임 제작 파이프라인 — 리뷰에서 시작한 기획을 작품별 개발과 공용 도구에 연결합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/01_Pipeline.png)
+![게임 제작 파이프라인 — 리뷰에서 시작한 기획을 작품별 개발과 공용 도구에 연결합니다.](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.png)
 
 개발자가 목표와 권한을 정하고 필요할 때 기획, 구현, QA 검토를 나눕니다.
 
@@ -65,9 +65,9 @@ Mermaid의 배치는 렌더링 환경에 따라 달라집니다.
 
 <div><br></div>
 
-[제작 과정](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow) | 제작 절차 | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.mmd)
+[제작 과정](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow) | 제작 절차 | [PNG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.png) | [SVG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.svg) | [Mermaid](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.mmd)
 
-![리뷰에서 첫 콘텐츠까지 — 한 판에서 확인할 질문을 정하고 플레이 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.png)
+![리뷰에서 첫 콘텐츠까지 — 핵심 플레이에서 확인할 질문을 정하고 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.png)
 
 가상 예시로 시간 표시만 바꿔 경로 선택을 비교합니다.<br>
 실제 시험 결과와 구분합니다.

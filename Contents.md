@@ -16,7 +16,7 @@
 　리뷰에서 시작해 작품별 개발과 공용 도구로 이어지는 구조를 소개합니다.</p>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-main.svg" alt="리뷰에서 Unity 제작까지"></a><br>
-　아이디어를 한 판으로 구현하고 본 제작으로 넘기는 과정을 설명합니다.</p>
+　아이디어를 핵심 플레이로 구현하고 본 제작으로 넘기는 과정을 설명합니다.</p>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-game-assets-main.svg" alt="UI, 시각 효과와 오디오"></a><br>
 　캐릭터 외에 UI와 시각 효과, 배경음악과 효과음을 준비하는 절차입니다.</p>
@@ -50,6 +50,9 @@
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-main.svg" alt="파이프라인 검증 결과"></a><br>
 　기획과 PoC, 독립 QA, 작업 복원과 공용 도구의 검증 범위를 구분합니다.</p>
 
+<p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Shadow-Regression-main.svg" alt="그림자 변경 범위 검증"></a><br>
+　나무를 수정할 때 몬스터와 풀의 그림자가 그대로 유지되는지 확인하는 절차입니다.</p>
+
 <p><br></p>
 
 <p><br></p>
@@ -59,7 +62,7 @@
 <div><br></div>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Prototype-main.svg" alt="공용 PoC와 저장 복원"></a><br>
-　대표 한 판에서 진행 상황을 저장하고 다시 불러온 결과입니다.</p>
+　대표 플레이 구간에서 진행 상황을 저장하고 다시 불러온 결과입니다.</p>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Cross-Review-main.svg" alt="기획과 구현 교차 검토"></a><br>
 　시작 역할 선택과 진행 중 역할 변경의 구현 범위를 대조했습니다.</p>
@@ -150,7 +153,7 @@
 
 <div><br></div>
 
-리뷰와 기획, 캐릭터와 공용 에셋 제작 절차, 대표 한 판의 구현과 테스트
+리뷰와 기획, 캐릭터와 공용 에셋 제작 절차, 핵심 플레이 구현과 테스트
 
 - [제작 단계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)
 - [프로젝트별 캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)
@@ -238,6 +241,7 @@ OpenAI Academy 교육 과정과 수료 이력
 
 - **[기획과 PoC](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype)** — 시작 역할별 완주와 저장 복원 확인. 제작 여부는 직접 플레이 평가 후 결정
 - **[독립 QA](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Cross-Review)** — 시작 역할 선택과 진행 중 변경을 구분해 완료 범위 확정. 기존 기록을 대조한 사례
+- **[그림자 변경 범위 검증](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression)** — 수정한 대상과 기존 상태를 유지할 대상의 화면 비교
 - **[작업 복원](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Resume)** — 이전 대화 없이 남은 QA를 마치고 인계 진행
 - **[공용 도구 재사용](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)** — 새 Unity 프로젝트에서 1.0.0 배치와 1.1.0 설치 및 재설치 확인
 - **[스킬 관리](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation)** — 개발 프로젝트 8개의 설치 52건이 관리 원본과 일치

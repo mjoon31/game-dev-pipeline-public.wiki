@@ -6,9 +6,9 @@
 
 [포트폴리오 상세 페이지 | 제작 과정](https://mjoon31.github.io/mjoon31/projects/game-production-pipeline/#workflow)
 
-![리뷰에서 첫 콘텐츠까지 — 한 판에서 확인할 질문을 정하고 플레이 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/mjoon31/game-dev-pipeline-public/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.png)
+![리뷰에서 첫 콘텐츠까지 — 핵심 플레이에서 확인할 질문을 정하고 결과에 따라 다음 작업을 선택합니다.](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.png)
 
-[제작 절차 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02) | [PNG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.png) | [SVG](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.svg) | [Mermaid](https://github.com/mjoon31/game-dev-pipeline-public/blob/fd1f8a4bf42f64344a017a045e6718c08ed1c911/Diagrams/02_Workflow.mmd)
+[제작 절차 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-02) | [PNG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.png) | [SVG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.svg) | [Mermaid](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/02_Workflow.mmd)
 
 <p><br></p>
 
@@ -55,18 +55,18 @@
 
 <div><br></div>
 
-공용 Unity 프로젝트에서 대표 한 판을 만듭니다.<br>
+공용 Unity 프로젝트에서 게임의 핵심을 보여 줄 대표 플레이 구간을 구현합니다.<br>
 위 예시에서는 길과 남은 시간을 고정하고 들고 있는 짐의 가치만 바꿉니다.
 
-- **규칙 확인** — 제시간에 도착하면 물건을 확보하고 시간 초과 시 잃는지 검사합니다. 재시작하면 이전 판의 짐이 남지 않아야 합니다.
-- **직접 플레이** — 개발자와 처음 접한 플레이어의 기록을 구분합니다. 갈림길에서 내린 결정과 그 이유를 듣고, 다음 판을 자발적으로 시작했을 때 무엇을 바꿨는지 기록합니다.
+- **규칙 확인** — 제시간에 도착하면 물건을 확보하고 시간 초과 시 잃는지 검사합니다. 다시 시작했을 때 이전에 들고 있던 짐이 남지 않아야 합니다.
+- **직접 플레이** — 개발자와 처음 접한 플레이어의 기록을 구분합니다. 갈림길에서 내린 결정과 그 이유를 듣고, 자발적으로 다시 플레이할 때 무엇을 바꿨는지 기록합니다.
 - **해석** — 길을 바꿨더라도 길을 잘못 알아본 경우와 짐을 잃기 싫어서 돌아온 경우를 구분합니다.
 
 <p><br></p>
 
 <p><br></p>
 
-### 한 판을 확인한 뒤의 결정
+### 핵심 플레이 검증 후 제작 판단
 
 <div><br></div>
 
