@@ -51,7 +51,7 @@
 　선행 작업을 확인하고 검증 결과를 다음 담당자에게 전달합니다.</p>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Decision-Records-main.svg" alt="기술 결정과 문제 해결"></a><br>
-　같은 문제의 수정 회차와 시험 결과를 연결해 판단 근거를 남깁니다.</p>
+　기술을 선택한 이유와 문제 해결 과정에서 확인한 근거를 정리합니다.</p>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-main.svg" alt="파이프라인 검증 결과"></a><br>
 　기획과 PoC, 독립 QA, 작업 복원과 공용 도구의 검증 범위를 구분합니다.</p>

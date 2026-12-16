@@ -19,7 +19,7 @@
 
 - **[리뷰에서 첫 콘텐츠까지](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)** — 대표 플레이 구간을 직접 체험하고 상세 기획 진행, 재시험, 보류를 결정합니다.
 - **[본 제작과 아키텍처 선정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Architecture)** — 작품에 맞는 개발 기준을 정하고 기능별 책임을 나눕니다.
-- **[기술 결정과 문제 해결](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records)** — 선택한 이유와 수정 회차별 시험 결과를 연결합니다.
+- **[기술 결정과 문제 해결](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records)** — 구조를 선택한 이유와 실제 변경 내용, 시험 결과를 연결합니다.
 - **[캐릭터와 공용 에셋](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)** — 캐릭터 모델 검토와 UI, 시각 효과, 오디오의 제작 절차를 구분합니다.
 - **[Codex와 역할 분담](https://github.com/mjoon31/game-dev-pipeline-public/wiki/AI-Collaboration)** — 작업 범위를 정하고 기획, 구현, 검증 결과를 대조합니다.
 
