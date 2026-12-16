@@ -6,6 +6,7 @@
 <br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Overview"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Overview-side.svg" alt="파이프라인 개요"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-side.svg" alt="리뷰에서 Unity 제작까지"></a><br>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Architecture-side.svg" alt="본 제작과 구조 선택"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-game-assets-side.svg" alt="UI, 시각 효과와 오디오"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Diagrams-side.svg" alt="구성과 절차"></a><br>
 
@@ -20,6 +21,7 @@
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Git-Automation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Git-Automation-side.svg" alt="Git 자동화"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Unity-Editor-Tools-side.svg" alt="Unity 에디터 도구"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Work-Handoff-side.svg" alt="검증과 작업 인계"></a><br>
+<a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Decision-Records-side.svg" alt="기술 결정과 문제 해결"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-side.svg" alt="파이프라인 검증 결과"></a><br>
 <a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shadow-Regression"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Shadow-Regression-side.svg" alt="변경 통제와 회귀 방지"></a><br>
 

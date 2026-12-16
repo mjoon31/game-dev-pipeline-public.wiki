@@ -51,6 +51,18 @@
 
 <p><br></p>
 
+## 근거가 빠지거나 검수 대상이 바뀌면 인계를 멈추는가?
+
+<div><br></div>
+
+2026년 12월 16일, 격리된 예제에서 [본 제작 기준](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Architecture)과 [판단 근거 기록](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records)을 확인했습니다. 검수 제출 후 보호 대상이 바뀌면 인계가 중단됐습니다. 완료 판단에 필요한 기록에서 아직 확인하지 않은 범위를 비워 두면 작업을 완료할 수 없었습니다.
+
+이 시험은 작업 기록과 인계 조건을 확인했습니다. 실제 게임에서의 동작과 재수정 비용에 미친 영향은 측정하지 않았습니다.
+
+<p><br></p>
+
+<p><br></p>
+
 ## 대화가 끊겨도 남은 검수부터 이어갈 수 있는가?
 
 <div><br></div>

@@ -18,6 +18,9 @@
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-main.svg" alt="리뷰에서 Unity 제작까지"></a><br>
 　아이디어를 핵심 플레이로 구현하고 본 제작으로 넘기는 과정을 설명합니다.</p>
 
+<p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Architecture-main.svg" alt="본 제작과 구조 선택"></a><br>
+　작품별 개발 기준을 정하고 상태를 관리할 위치와 선택 이유를 비교합니다.</p>
+
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Production-Workflow-game-assets-main.svg" alt="UI, 시각 효과와 오디오"></a><br>
 　캐릭터 외에 UI와 시각 효과, 배경음악과 효과음을 준비하는 절차입니다.</p>
 
@@ -46,6 +49,9 @@
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Work-Handoff-main.svg" alt="검증과 작업 인계"></a><br>
 　선행 작업을 확인하고 검증 결과를 다음 담당자에게 전달합니다.</p>
+
+<p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Decision-Records-main.svg" alt="기술 결정과 문제 해결"></a><br>
+　같은 문제의 수정 회차와 시험 결과를 연결해 판단 근거를 남깁니다.</p>
 
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Validation-main.svg" alt="파이프라인 검증 결과"></a><br>
 　기획과 PoC, 독립 QA, 작업 복원과 공용 도구의 검증 범위를 구분합니다.</p>
@@ -156,6 +162,7 @@
 리뷰와 기획, 캐릭터와 공용 에셋 제작 절차, 핵심 플레이 구현과 테스트
 
 - [제작 단계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow)
+- [Unity 본 제작 개발 기준과 아키텍처 선정](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Architecture)
 - [프로젝트별 캐릭터 스타일 비교 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Character-Style)
 - [UI, 시각 효과, 배경음악과 효과음](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Production-Workflow#game-assets)
 - [공용 PoC 실행 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Prototype)
@@ -194,6 +201,7 @@
 - [외부 SDK 연동 도구 설계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/SDK-Integration)
 - [Unity 클라이언트와 백엔드, DB 협업 설계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Client-Backend-DB)
 - [작업 인계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff)
+- [기술 결정과 문제 해결 이력 관리](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Decision-Records)
 - [07 중복 처리](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-07)
 - [공개 동기화](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-08)
 

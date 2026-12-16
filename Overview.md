@@ -13,7 +13,7 @@
 [전체 구성 설명](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Diagrams#diagram-01) | [PNG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.png) | [SVG](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.svg) | [Mermaid](https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/workflow/01_Pipeline.mmd)
 
 - **분야** — AI 협업과 게임 개발 자동화
-- **개발 기간** — 2026년 12월
+- **개발 기간** — 2026.12.12 ~ 2026.12.16
 - **개발 인원** — 1명, 개인 프로젝트
 - **담당 작업** — 파이프라인 구조 설계, Codex 작업 관리, Unity 검증
 
