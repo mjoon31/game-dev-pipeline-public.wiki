@@ -47,6 +47,9 @@
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Unity-Editor-Tools-main.svg" alt="Unity 에디터 도구"></a><br>
 　카메라 프리뷰부터 격자 배치까지 공용 도구 다섯 가지를 소개합니다.</p>
 
+<p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shared-Game-Systems"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Shared-Game-Systems-main.svg" alt="공용 게임 시스템"></a><br>
+　게임마다 달라지는 데이터와 공통으로 쓰는 기능을 구분합니다.</p>
+
 <p><a href="https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff"><img src="https://raw.githubusercontent.com/wiki/mjoon31/game-dev-pipeline-public/images/navigation/Work-Handoff-main.svg" alt="검증과 작업 인계"></a><br>
 　선행 작업을 확인하고 검증 결과를 다음 담당자에게 전달합니다.</p>
 

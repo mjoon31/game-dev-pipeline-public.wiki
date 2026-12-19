@@ -1,6 +1,6 @@
 # 게임 제작 파이프라인
 
-**개발 기간** — 2026.12.12 ~ 2026.12.16
+**개발 기간** — 2026.12.12 ~ 2026.12.17
 
 게임 리뷰에서 찾은 아이디어를 Unity에서 핵심 플레이로 구현하고, 검증한 작업 절차와 도구를 다음 게임에 활용합니다.<br>
 이 Wiki에는 직접 정한 기준, Codex와 나눈 작업, 실제 시험에서 확인한 범위를 정리했습니다.
@@ -64,6 +64,7 @@
 <div><br></div>
 
 - [공용 에디터 도구](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Unity-Editor-Tools) — 카메라 프리뷰, 소품 그림자, 색상과 카툰화, 카메라 페이드, 격자 배치
+- [공용 게임 시스템](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shared-Game-Systems) — 조리와 제작, 지역 이동과 복귀, 성장과 강화
 - [파이프라인 검증 결과](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Validation) — 실제 시험에서 확인한 범위와 남은 항목
 - [향후 확장 계획](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Roadmap) — 프로젝트별 캐릭터 스타일, SDK 연동, 서버 협업과 팀 운영 설계
 

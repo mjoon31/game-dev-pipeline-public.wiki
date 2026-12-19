@@ -112,4 +112,4 @@ Codex는 모델 형상에 맞춰 점유 칸과 바닥 기준점을 제안하는 
 
 ---
 
-다음 문서 | [검증과 작업 인계](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Work-Handoff)
+다음 문서 | [공용 게임 시스템](https://github.com/mjoon31/game-dev-pipeline-public/wiki/Shared-Game-Systems)
